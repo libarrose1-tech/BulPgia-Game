@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BulPgia", "BulPgia\BulPgia.csproj", "{B6F96716-A85F-4920-99D2-04D02688CC02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6F96716-A85F-4920-99D2-04D02688CC02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6F96716-A85F-4920-99D2-04D02688CC02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6F96716-A85F-4920-99D2-04D02688CC02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6F96716-A85F-4920-99D2-04D02688CC02}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94DED8C3-467B-4CFD-9DA3-11F7AAAA57F2}
+	EndGlobalSection
+EndGlobal
